@@ -2,8 +2,44 @@ import styles from "./page.module.css";
 
 export const metadata = {
   title: "Contact",
+
   description:
     "Contact information and academic profiles of Umesh Dahal, a physics student at Tribhuvan University, Nepal.",
+
+  alternates: {
+    canonical: "/contact/",
+  },
+
+  openGraph: {
+    title: "Contact | Umesh Dahal",
+    description:
+      "Get in touch with Umesh Dahal for academic communication, scientific collaboration, research opportunities, and professional inquiries.",
+    url: "/contact/",
+    siteName: "Umesh Dahal",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/social-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact | Umesh Dahal",
+    description:
+      "Get in touch with Umesh Dahal for academic communication, scientific collaboration, research opportunities, and professional inquiries.",
+    images: [
+      {
+        url: "/social-preview.png",
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
 };
 
 export default function ContactPage() {

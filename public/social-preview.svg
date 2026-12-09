@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="630"
+     viewBox="0 0 1200 630">
+
+  <rect width="1200" height="630" fill="#0d141b"/>
+
+  <rect x="48" y="48"
+        width="1104" height="534"
+        rx="24"
+        fill="#151f29"
+        stroke="#2b3a47"
+        stroke-width="2"/>
+
+  <rect x="100" y="110"
+        width="76" height="6"
+        rx="3"
+        fill="#69b7e5"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="100" y="162"
+          font-size="19"
+          font-weight="bold"
+          letter-spacing="3"
+          fill="#69b7e5">
+      ACADEMIC AND RESEARCH WEBSITE
+    </text>
+
+    <text x="100" y="260"
+          font-size="82"
+          font-weight="bold"
+          fill="#edf2f7">
+      Umesh Dahal
+    </text>
+
+    <text x="100" y="319"
+          font-size="35"
+          font-weight="bold"
+          fill="#69b7e5">
+      Physics Student &amp; Aspiring Researcher
+    </text>
+
+    <text x="100" y="383"
+          font-size="27"
+          fill="#edf2f7">
+      Central Department of Physics
+    </text>
+
+    <text x="100" y="422"
+          font-size="25"
+          fill="#aab7c4">
+      Tribhuvan University, Nepal
+    </text>
+
+    <line x1="100" y1="461"
+          x2="1100" y2="461"
+          stroke="#2b3a47"
+          stroke-width="2"/>
+
+    <text x="100" y="500"
+          font-size="23"
+          fill="#aab7c4">
+      Computational Physics · DFT · Graphene · Biophysics
+    </text>
+
+    <text x="100" y="545"
+          font-size="21"
+          fill="#69b7e5">
+      umesh-dahal.com.np
+    </text>
+
+  </g>
+</svg>

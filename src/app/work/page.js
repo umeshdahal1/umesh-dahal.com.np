@@ -2,8 +2,44 @@ import styles from "./page.module.css";
 
 export const metadata = {
   title: "Selected Work",
+
   description:
     "Selected academic projects, manuscripts, and research work of Umesh Dahal.",
+
+  alternates: {
+    canonical: "/work/",
+  },
+
+  openGraph: {
+    title: "Selected Work | Umesh Dahal",
+    description:
+      "Explore selected academic projects, research manuscripts, and scientific work in graphene, materials physics, spectroscopy, and applied electrodynamics.",
+    url: "/work/",
+    siteName: "Umesh Dahal",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/social-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Selected Work | Umesh Dahal",
+    description:
+      "Explore selected academic projects, research manuscripts, and scientific work in graphene, materials physics, spectroscopy, and applied electrodynamics.",
+    images: [
+      {
+        url: "/social-preview.png",
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
 };
 
 const works = [

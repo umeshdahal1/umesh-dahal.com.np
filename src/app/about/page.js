@@ -2,10 +2,45 @@ import styles from "./page.module.css";
 
 export const metadata = {
   title: "About",
+
   description:
     "Learn about Umesh Dahal, a physics student at the Central Department of Physics, Tribhuvan University, Nepal.",
-};
 
+  alternates: {
+    canonical: "/about/",
+  },
+
+  openGraph: {
+    title: "About | Umesh Dahal",
+    description:
+      "Learn about my academic background, research interests, affiliation with Tribhuvan University, and long-term academic goals in physics.",
+    url: "/about/",
+    siteName: "Umesh Dahal",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/social-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "About | Umesh Dahal",
+    description:
+      "Learn about my academic background, research interests, affiliation with Tribhuvan University, and long-term academic goals in physics.",
+    images: [
+      {
+        url: "/social-preview.png",
+        alt: "Umesh Dahal — Academic and Research Website",
+      },
+    ],
+  },
+};
 export default function AboutPage() {
   return (
     <main className={styles.main}>
